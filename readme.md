@@ -5,7 +5,6 @@ Project is a faster way to building a Node.js RESTful API in TypeScript.
 Start use now and just focus on your business and not spending hours in project configuration.
 
 ### Features
-
 - **Beautiful Code** thanks to the awesome annotations of the libraries from [pleerock](https://github.com/pleerock).
 - **Dependency Injection** done with the nice framework from [TypeDI](https://github.com/pleerock/typedi).
 - **Simplified Database Query** with the ORM [TypeORM](https://github.com/typeorm/typeorm).
